@@ -285,148 +285,6 @@ header {
   flex-shrink: 0;
 }
 .help-btn:hover { border-color: var(--accent); color: var(--accent-light); }
-.chord-pick-btn {
-  background: none;
-  border: 1px solid var(--accent-dim);
-  color: var(--accent-light);
-  border-radius: 4px;
-  padding: 2px 8px;
-  font-size: 0.67rem;
-  font-family: 'Noto Sans JP', sans-serif;
-  cursor: pointer;
-  transition: all 0.15s;
-  white-space: nowrap;
-}
-.chord-pick-btn:hover { background: var(--accent-dim); color: #fff; }
-.chord-insert-inline-btn {
-  background: none;
-  border: 1px solid var(--border);
-  color: var(--text-dim);
-  border-radius: 4px;
-  padding: 2px 7px;
-  font-size: 0.67rem;
-  font-family: 'Noto Sans JP', sans-serif;
-  cursor: pointer;
-  transition: all 0.15s;
-  white-space: nowrap;
-}
-.chord-insert-inline-btn:hover { border-color: var(--accent); color: var(--accent-light); }
-.chord-insert-inline-btn.done  { border-color: #4a8a4a; color: #80d080; }
-
-/* ── Chord Picker Modal ── */
-.chord-picker-overlay {
-  display: none;
-  position: fixed; inset: 0;
-  background: rgba(0,0,0,0.55);
-  z-index: 300;
-  align-items: center; justify-content: center;
-}
-.chord-picker-overlay.open { display: flex; }
-.chord-picker-modal {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 18px 18px 16px;
-  width: min(420px, calc(100vw - 24px));
-  max-height: 85vh;
-  overflow-y: auto;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
-  position: relative;
-}
-.chord-picker-modal h2 {
-  font-family: 'Kiwi Maru', serif;
-  font-size: 0.95rem;
-  color: var(--accent-light);
-  margin-bottom: 12px;
-  display: flex; align-items: center; gap: 8px;
-}
-.cp-section-label {
-  font-size: 0.64rem;
-  color: var(--text-dim);
-  letter-spacing: 0.1em;
-  margin-bottom: 5px;
-  margin-top: 10px;
-}
-.cp-root-grid {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 5px;
-  margin-bottom: 2px;
-}
-.cp-suffix-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 5px;
-}
-.cp-btn {
-  background: var(--panel2);
-  border: 1px solid var(--border);
-  color: var(--text-dim);
-  border-radius: 5px;
-  padding: 6px 2px;
-  font-size: 0.75rem;
-  font-family: 'Noto Sans JP', sans-serif;
-  cursor: pointer;
-  transition: all 0.12s;
-  text-align: center;
-}
-.cp-btn:hover { border-color: var(--accent); color: var(--text); }
-.cp-btn.selected { background: var(--accent-dim); border-color: var(--accent); color: var(--accent-light); font-weight: 700; }
-.cp-preview {
-  margin-top: 14px;
-  padding: 10px 14px;
-  background: var(--panel2);
-  border-radius: 7px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-.cp-preview-text {
-  font-family: 'Noto Sans JP', sans-serif;
-  font-size: 1.1rem;
-  color: var(--chord-col);
-  font-weight: 700;
-  letter-spacing: 0.05em;
-}
-.cp-insert-btn {
-  background: rgba(212,160,68,0.12);
-  border: 1px solid var(--accent-dim);
-  color: var(--accent-light);
-  border-radius: 6px;
-  padding: 6px 14px;
-  font-size: 0.78rem;
-  font-family: 'Noto Sans JP', sans-serif;
-  cursor: pointer;
-  transition: all 0.15s;
-  white-space: nowrap;
-  font-weight: 700;
-}
-.cp-insert-btn:hover { background: var(--accent-dim); color: #fff; }
-.cp-insert-btn.done  { background: #3a6a3a; border-color: #4a8a4a; color: #80d080; }
-.cp-copy-btn {
-  background: var(--accent-dim);
-  border: 1px solid var(--accent);
-  color: var(--accent-light);
-  border-radius: 6px;
-  padding: 6px 16px;
-  font-size: 0.78rem;
-  font-family: 'Noto Sans JP', sans-serif;
-  cursor: pointer;
-  transition: all 0.15s;
-  white-space: nowrap;
-  font-weight: 700;
-}
-.cp-copy-btn:hover { background: var(--accent); color: #fff; }
-.cp-copy-btn.copied { background: #3a6a3a; border-color: #4a8a4a; color: #80d080; }
-.cp-close {
-  position: absolute; top: 12px; right: 14px;
-  background: none; border: none;
-  color: var(--text-dim); font-size: 1.1rem;
-  cursor: pointer; padding: 2px 6px;
-  border-radius: 4px; transition: all 0.15s;
-}
-.cp-close:hover { color: var(--text); background: rgba(255,255,255,0.05); }
 
 /* ── Help Modal ── */
 .help-overlay {
@@ -633,7 +491,6 @@ textarea::placeholder { color: var(--text-dim); }
 /* ── Mobile ── */
 .mob-top-tabs { display: none; }
 .mob-song-select-wrap { display: none; }
-.mob-tool-bar { display: none; }
 .mob-song-select {
   flex: 1; background: var(--panel); color: var(--text);
   border: 1px solid var(--border); border-radius: 6px;
@@ -654,29 +511,108 @@ textarea::placeholder { color: var(--text-dim); }
 }
 .mob-del-btn:hover { border-color: var(--unknown); color: var(--unknown); background: rgba(200,50,50,0.1); }
 @media (max-width: 700px) {
-  body { display: flex; flex-direction: column; height: 100dvh; overflow: hidden; }
-  header { padding: 6px 12px; flex-shrink: 0; flex-wrap: nowrap; }
-  .logo { font-size: 0.9rem; }
-  .hint { display: none; }
+  /* body をflexに変えて全体を縦積み＋スクロール可能に */
+  body {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  /* ヘッダー */
+  header {
+    padding: 6px 12px;
+    flex-shrink: 0;
+    flex-wrap: nowrap;
+  }
+  .logo  { font-size: 0.9rem; }
+  .hint  { display: none; }
   .theme-btn { padding: 3px 10px; font-size: 0.68rem; }
-  .inst-bar { padding: 3px 8px; flex-wrap: nowrap; flex-shrink: 0; }
+
+  /* 楽器バー：上下を極力詰める */
+  .inst-bar {
+    padding: 3px 8px;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
   .inst-label { display: none; }
-  .inst-btn { flex: 1; min-width: 0; justify-content: center; padding: 3px 2px; font-size: 0.68rem; white-space: nowrap; border-radius: 4px; }
-  .mob-top-tabs { display: flex; flex-shrink: 0; background: var(--panel2); border-bottom: 1px solid var(--border); }
-  .mob-top-tab { flex: 1; background: none; border: none; border-bottom: 2px solid transparent; color: var(--text-dim); font-family: "Noto Sans JP", sans-serif; font-size: 0.8rem; padding: 7px 4px; cursor: pointer; transition: all 0.15s; display: flex; align-items: center; justify-content: center; gap: 4px; }
-  .mob-top-tab.active { color: var(--accent-light); border-bottom-color: var(--accent); background: rgba(212,160,68,0.07); }
-  .workspace { flex: 1; min-height: 0; grid-template-columns: 1fr; grid-template-rows: 1fr; overflow: hidden; display: grid; }
+  .inst-btn {
+    flex: 1; min-width: 0;
+    justify-content: center;
+    padding: 3px 2px;
+    font-size: 0.68rem;
+    white-space: nowrap;
+    border-radius: 4px;
+  }
+
+  /* タブバー */
+  .mob-top-tabs {
+    display: flex;
+    flex-shrink: 0;
+    background: var(--panel2);
+    border-bottom: 1px solid var(--border);
+  }
+  .mob-top-tab {
+    flex: 1; background: none; border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--text-dim);
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 0.8rem; padding: 7px 4px;
+    cursor: pointer; transition: all 0.15s;
+    display: flex; align-items: center; justify-content: center; gap: 4px;
+  }
+  .mob-top-tab.active {
+    color: var(--accent-light);
+    border-bottom-color: var(--accent);
+    background: rgba(212,160,68,0.07);
+  }
+
+  /* ワークスペース：残り全部を使いflexで */
+  .workspace {
+    flex: 1;
+    min-height: 0;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    overflow: hidden;
+    display: grid;
+  }
+
+  /* パネル切り替え */
   .library-panel { display: none !important; }
-  .editor-panel { display: none; border-right: none; flex-direction: column; overflow: hidden; }
-  .view-panel { display: none; flex-direction: column; overflow: hidden; }
+  .editor-panel  { display: none; border-right: none; flex-direction: column; overflow: hidden; }
+  .view-panel    { display: none; flex-direction: column; overflow: hidden; }
   .editor-panel.mob-active, .view-panel.mob-active { display: flex; }
-  .mob-song-select-wrap { display: flex; align-items: center; gap: 6px; padding: 5px 10px; border-bottom: 1px solid var(--border); background: var(--panel2); flex-shrink: 0; }
-  .mob-tool-bar { display: flex !important; align-items: center; gap: 5px; padding: 5px 8px; border-bottom: 1px solid var(--border); background: var(--panel2); flex-shrink: 0; flex-wrap: wrap; }
-  .panel-bar { display: none !important; }
+
+  /* 曲リストプルダウン */
+  .mob-song-select-wrap {
+    display: flex; align-items: center; gap: 6px;
+    padding: 5px 10px; border-bottom: 1px solid var(--border);
+    background: var(--panel2); flex-shrink: 0;
+  }
+
+  /* 編集パネル内部 */
+  .editor-panel .panel-bar { flex-shrink: 0; flex-wrap: wrap; gap: 5px; padding: 5px 10px; }
   .editor-panel .title-row { flex-shrink: 0; flex-wrap: wrap; gap: 4px !important; padding: 4px 10px; }
   .title-input { font-size: 0.95rem !important; }
-  textarea { flex: 1; min-height: 0; font-size: 1rem; line-height: 1.9; padding: 10px 12px; -webkit-text-size-adjust: 100%; overflow-y: auto; -webkit-overflow-scrolling: touch; }
-  .view-scroll { flex: 1; min-height: 0; padding: 14px 12px 24px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  textarea {
+    flex: 1; min-height: 0;
+    font-size: 1rem; line-height: 1.9;
+    padding: 10px 12px;
+    -webkit-text-size-adjust: 100%;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* プレビューパネル内部 */
+  .panel-bar { flex-shrink: 0; flex-wrap: wrap; overflow: visible; gap: 5px; padding: 6px 10px; }
+  .bar-left { display: none; }
+  .view-scroll {
+    flex: 1; min-height: 0;
+    padding: 14px 12px 24px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
   .lib-item { padding: 11px 10px; }
   .lib-item-name { font-size: 0.9rem; }
 }
@@ -728,22 +664,13 @@ textarea::placeholder { color: var(--text-dim); }
       <button class="lib-new-btn" id="libNewBtnMob">＋ 新規</button>
       <button class="mob-del-btn" id="mobDelBtn" title="選択中の曲を削除">🗑</button>
     </div>
-    <div class="mob-tool-bar">
-      <span id="charCountMob" style="font-size:0.64rem;color:var(--text-dim);">0 文字</span>
-      <button class="chord-pick-btn" onclick="document.getElementById('chordPickBtn').click()">コード</button>
-      <button class="chord-insert-inline-btn" onclick="document.getElementById('chordInsertInlineBtn').click()">挿入</button>
-      <span class="panel-divider"></span>
-      <button class="lib-save-btn" onclick="document.getElementById('libSaveBtn').click()">💾 保存</button>
-      <button class="help-btn" onclick="document.getElementById('helpBtn').click()">説明</button>
-    </div>
     <div class="panel-bar">
       <div class="bar-left"><div class="dot"></div>タイトル・歌詞</div>
-      <span id="charCount" style="font-size:0.64rem;">0 文字</span>
-        <button class="chord-pick-btn" id="chordPickBtn" title="コードを選択">コード</button>
-        <button class="chord-insert-inline-btn" id="chordInsertInlineBtn" title="カーソル位置に挿入">挿入</button>
-        <span style="width:1px;background:var(--border);align-self:stretch;margin:0 3px;"></span>
+      <div style="display:flex;gap:5px;align-items:center;">
+        <span id="charCount" style="font-size:0.64rem;">0 文字</span>
         <button class="lib-save-btn" id="libSaveBtn">💾 保存</button>
-        <button class="help-btn" id="helpBtn" title="使い方">説明</button>
+        <button class="help-btn" id="helpBtn" title="使い方">？</button>
+      </div>
     </div>
     <div class="title-row">
       <span class="title-label">タイトル</span>
@@ -844,41 +771,7 @@ const DB_UKULELE = {
   'C6':'0000','G6':'0202','A6':'2424',
   'Cadd9':'0205','Gadd9':'0230','Aadd9':'2402',
   'C9':'0201','D9':'2423','G9':'0212','A9':'0102',
-  'Am7b5':'2323','Em7b5':'0232','Dm7b5':'2313',,
-  'CmM7':'0332','C#mM7':'1443','DbmM7':'1443','DmM7':'2554','D#mM7':'3110','EbmM7':'3110',
-  'EmM7':'1402','FmM7':'1013','F#mM7':'2124','GbmM7':'2124','GmM7':'0231','G#mM7':'4342','AbmM7':'4342',
-  'AmM7':'1100','A#mM7':'2211','BbmM7':'2211','BmM7':'3322',
-  'Cdim7':'0101','C#dim7':'1212','Dbdim7':'1212','Ddim7':'2323','D#dim7':'0101','Ebdim7':'0101',
-  'Edim7':'0101','Fdim7':'1212','F#dim7':'2323','Gbdim7':'2323','Gdim7':'0101','G#dim7':'1212','Abdim7':'1212',
-  'Adim7':'2323','A#dim7':'0101','Bbdim7':'0101','Bdim7':'1212',
-  'Cm6':'0333','C#m6':'1444','Dbm6':'1444','Dm6':'2210','D#m6':'3321','Ebm6':'3321',
-  'Em6':'0102','Fm6':'1213','F#m6':'2324','Gbm6':'2324','Gm6':'0232','G#m6':'1343','Abm6':'1343',
-  'Am6':'2040','A#m6':'3151','Bbm6':'3151','Bm6':'4262',
-  'Cmadd9':'0333','C#madd9':'1444','Dbmadd9':'1444','Dmadd9':'2213','D#madd9':'3324','Ebmadd9':'3324',
-  'Emadd9':'2402','Fmadd9':'3013','F#madd9':'2120','Gbmadd9':'2120','Gmadd9':'0231','G#madd9':'1342','Abmadd9':'1342',
-  'Amadd9':'2032','A#madd9':'3143','Bbmadd9':'3143','Bmadd9':'4254',
-  'Cm9':'0333','C#m9':'1000','Dbm9':'1000','Dm9':'2213','D#m9':'0111','Ebm9':'0111',
-  'Em9':'0202','Fm9':'1010','F#m9':'2121','Gbm9':'2121','Gm9':'0231','G#m9':'1342','Abm9':'1342',
-  'Am9':'0000','A#m9':'3111','Bbm9':'3111','Bm9':'2222',
-  'CM9':'0002','C#M9':'1113','DbM9':'1113','DM9':'2224','D#M9':'3330','EbM9':'3330',
-  'EM9':'1302','FM9':'2010','F#M9':'3121','GbM9':'3121','GM9':'0222','G#M9':'1333','AbM9':'1333',
-  'AM9':'1204','A#M9':'2315','BbM9':'2315','BM9':'3421',
-  'E9':'1202','F9':'2010','F#9':'0121','Gb9':'0121','G9':'0212','G#9':'1323','Ab9':'1323',
-  'C11':'0201','C#11':'1312','Db11':'1312','D11':'2120','D#11':'3231','Eb11':'3231',
-  'E11':'0200','F11':'1011','F#11':'2122','Gb11':'2122','G11':'0210','G#11':'1321','Ab11':'1321',
-  'A11':'0100','A#11':'1211','Bb11':'1211','B11':'2322',
-  'C13':'0000','C#13':'1111','Db13':'1111','D13':'2222','D#13':'3030','Eb13':'3030',
-  'E13':'1202','F13':'2010','F#13':'0424','Gb13':'0424','G13':'0202','G#13':'1313','Ab13':'1313',
-  'A13':'0102','A#13':'1213','Bb13':'1213','B13':'2324',
-  'Cm7b5':'2323','C#m7b5':'0101','Dbm7b5':'0101','Dm7b5':'2313','D#m7b5':'3424','Ebm7b5':'3424',
-  'C7b9':'0102','C#7b9':'1213','Db7b9':'1213','D7b9':'2324','D#7b9':'3031','Eb7b9':'3031',
-  'E7b9':'1303','F7b9':'2010','F#7b9':'0324','Gb7b9':'0324','G7b9':'0213','G#7b9':'1324','Ab7b9':'1324',
-  'A7b9':'0110','A#7b9':'1221','Bb7b9':'1221','B7b9':'2332',
-  'Caug7':'0110','C#aug7':'1221','Dbaug7':'1221','Daug7':'2332','D#aug7':'3003','Ebaug7':'3003',
-  'Eaug7':'1003','Faug7':'2110','F#aug7':'3221','Gbaug7':'3221','Gaug7':'0110','G#aug7':'1221','Abaug7':'1221',
-  'Aaug7':'2332','A#aug7':'3003','Bbaug7':'3003','Baug7':'0114',
-  'C#6':'2424','Db6':'2424','D#6':'3030','Eb6':'3030','F#6':'0202','Gb6':'0202',
-  'G#6':'1313','Ab6':'1313','A#6':'2020','Bb6':'2020','B6':'3131'
+  'Am7b5':'2323','Em7b5':'0232','Dm7b5':'2313',
 };
 
 // Guitar  E A D G B E  (6 digits, x=muted string represented as 'x', we'll use 99 internally)
@@ -914,46 +807,7 @@ const DB_GUITAR = {
   'C7sus4':'x33313','D7sus4':'xx0213','G7sus4':'3x3011','A7sus4':'x02030',
   'Cadd9': 'x32030','Dadd9': 'xx0230','Eadd9': '024100','Gadd9': '3x2033','Aadd9': 'x02200',
   'C9':    'x32330','D9':    'x54555','G9':    '3x2333','A9':    'x02423',
-  'Dm7b5': 'xx0111','Em7b5': '0x2333','Am7b5': 'x01213',,
-  'CmM7':'x35343','C#mM7':'x46454','DbmM7':'x46454','DmM7':'xx0221','D#mM7':'xx1332','EbmM7':'xx1332',
-  'EmM7':'021100','FmM7':'x03111','F#mM7':'244321','GbmM7':'244321','GmM7':'310030','G#mM7':'466544','AbmM7':'466544',
-  'AmM7':'x02110','A#mM7':'x13221','BbmM7':'x13221','BmM7':'x24332',
-  'Cdim7':'x3424x','C#dim7':'x4535x','Dbdim7':'x4535x','Ddim7':'xx0131','D#dim7':'xx1242','Ebdim7':'xx1242',
-  'Edim7':'012030','Fdim7':'1x023x','F#dim7':'2x134x','Gbdim7':'2x134x','Gdim7':'3x0101','G#dim7':'4x1212','Abdim7':'4x1212',
-  'Adim7':'x02323','A#dim7':'x13030','Bbdim7':'x13030','Bdim7':'x20131',
-  'C6':'x32210','C#6':'x46664','Db6':'x46664','D6':'xx0202','D#6':'xx1313','Eb6':'xx1313',
-  'E6':'022120','F6':'1x3231','F#6':'2x0342','Gb6':'2x0342','G6':'320000','G#6':'466544','Ab6':'466544',
-  'A6':'x02222','A#6':'x13333','Bb6':'x13333','B6':'x24444',
-  'Cm6':'x3535x','C#m6':'x46464','Dbm6':'x46464','Dm6':'xx0211','D#m6':'xx1322','Ebm6':'xx1322',
-  'Em6':'022020','Fm6':'133121','F#m6':'244232','Gbm6':'244232','Gm6':'310030','G#m6':'466454','Abm6':'466454',
-  'Am6':'x02212','A#m6':'x13323','Bbm6':'x13323','Bm6':'x24434',
-  'Cmadd9':'x3353x','C#madd9':'x46654','Dbadd9':'x46654','Dmadd9':'xx0231','D#madd9':'xx1342','Ebmadd9':'xx1342',
-  'Emadd9':'024000','Fmadd9':'133111','F#madd9':'244222','Gbmadd9':'244222','Gmadd9':'310033','G#madd9':'466444','Abmadd9':'466444',
-  'Amadd9':'x02410','A#madd9':'x13521','Bbmadd9':'x13521','Bmadd9':'x24532',
-  'Cm9':'x35343','C#m9':'x46454','Dbm9':'x46454','Dm9':'xx0211','D#m9':'xx1322','Ebm9':'xx1322',
-  'Em9':'020002','Fm9':'131111','F#m9':'242222','Gbm9':'242222','Gm9':'310033','G#m9':'x46444','Abm9':'x46444',
-  'Am9':'x02410','A#m9':'x13521','Bbm9':'x13521','Bm9':'x20232',
-  'CM9':'x32000','C#M9':'x46466','DbM9':'x46466','DM9':'xx0222','D#M9':'xx1333','EbM9':'xx1333',
-  'EM9':'021102','FM9':'103213','F#M9':'214324','GbM9':'214324','GM9':'3x0002','G#M9':'x11113','AbM9':'x11113',
-  'AM9':'x02120','A#M9':'x13231','BbM9':'x13231','BM9':'x24342',
-  'Cmadd9':'x3353x','C#add9':'x46886','Dbadd9':'x46886','Dadd9':'xx0230','D#add9':'xx1341','Ebadd9':'xx1341',
-  'E9':'020102','F9':'131213','F#9':'242324','Gb9':'242324','G9':'3x2333','G#9':'x11121','Ab9':'x11121',
-  'Cm9':'x35343','C#m9':'x46454','Dbm9':'x46454','Dm9':'xx0211','D#m9':'xx1322','Ebm9':'xx1322',
-  'Em9':'020002','Fm9':'131111','F#m9':'242222','Gbm9':'242222','Gm9':'353335','G#m9':'x46444','Abm9':'x46444',
-  'Am9':'x02410','A#m9':'x13521','Bbm9':'x13521','Bm9':'x20232',
-  'C11':'x32333','C#11':'x46464','Db11':'x46464','D11':'xx0211','D#11':'xx1322','Eb11':'xx1322',
-  'E11':'020200','F11':'131311','F#11':'242422','Gb11':'242422','G11':'3x3333','G#11':'x11121','Ab11':'x11121',
-  'A11':'x02030','A#11':'x13141','Bb11':'x13141','B11':'x24252',
-  'C13':'x32000','C#13':'x46886','Db13':'x46886','D13':'xx0212','D#13':'xx1323','Eb13':'xx1323',
-  'E13':'020102','F13':'131211','F#13':'242322','Gb13':'242322','G13':'3x2000','G#13':'x11121','Ab13':'x11121',
-  'A13':'x02020','A#13':'x13131','Bb13':'x13131','B13':'x21202',
-  'Cm7b5':'x34342','C#m7b5':'x45453','Dbm7b5':'x45453','Dm7b5':'xx0111','D#m7b5':'xx1222','Ebm7b5':'xx1222',
-  'C7b9':'x32323','C#7b9':'x46464','Db7b9':'x46464','D7b9':'xx0212','D#7b9':'xx1323','Eb7b9':'xx1323',
-  'E7b9':'020101','F7b9':'131211','F#7b9':'242322','Gb7b9':'242322','G7b9':'320001','G#7b9':'464544','Ab7b9':'464544',
-  'A7b9':'x02020','A#7b9':'x13131','Bb7b9':'x13131','B7b9':'x21202',
-  'Caug7':'x32110','C#aug7':'x43221','Dbaug7':'x43221','Daug7':'xx0332','D#aug7':'xx1003','Ebaug7':'xx1003',
-  'Eaug7':'032110','Faug7':'x03211','F#aug7':'x14322','Gbaug7':'x14322','Gaug7':'321004','G#aug7':'x21110','Abaug7':'x21110',
-  'Aaug7':'x03221','A#aug7':'x14332','Bbaug7':'x14332','Baug7':'x21003'
+  'Dm7b5': 'xx0111','Em7b5': '0x2333','Am7b5': 'x01213',
 };
 
 // Bass: single root note positions (E A D G strings, index 0=E,1=A,2=D,3=G)
@@ -984,340 +838,7 @@ const DB_BASS = {
   'A#7':'1:1',  'Bb7':'1:1',
   'C#m7':'2:4','Dbm7':'2:4','D#m7':'3:1','Ebm7':'3:1',
   'F#m7':'0:2','Gbm7':'0:2','G#m7':'0:4','Abm7':'0:4',
-  'A#m7':'1:1','Bbm7':'1:1',,
-  'CmM7':'2:3',
-  'Csus2':'2:3',
-  'Csus4':'2:3',
-  'C7sus4':'2:3',
-  'Cdim':'2:3',
-  'Cdim7':'2:3',
-  'Caug':'2:3',
-  'C6':'2:3',
-  'Cm6':'2:3',
-  'Cadd9':'2:3',
-  'Cmadd9':'2:3',
-  'C9':'2:3',
-  'Cm9':'2:3',
-  'CM9':'2:3',
-  'C11':'2:3',
-  'C13':'2:3',
-  'Cm7b5':'2:3',
-  'C7b9':'2:3',
-  'Caug7':'2:3',
-  'C#M7':'2:4',
-  'C#mM7':'2:4',
-  'C#sus2':'2:4',
-  'C#sus4':'2:4',
-  'C#7sus4':'2:4',
-  'C#dim':'2:4',
-  'C#dim7':'2:4',
-  'C#aug':'2:4',
-  'C#6':'2:4',
-  'C#m6':'2:4',
-  'C#add9':'2:4',
-  'C#madd9':'2:4',
-  'C#9':'2:4',
-  'C#m9':'2:4',
-  'C#M9':'2:4',
-  'C#11':'2:4',
-  'C#13':'2:4',
-  'C#m7b5':'2:4',
-  'C#7b9':'2:4',
-  'C#aug7':'2:4',
-  'DbM7':'2:4',
-  'DbmM7':'2:4',
-  'Dbsus2':'2:4',
-  'Dbsus4':'2:4',
-  'Db7sus4':'2:4',
-  'Dbdim':'2:4',
-  'Dbdim7':'2:4',
-  'Dbaug':'2:4',
-  'Db6':'2:4',
-  'Dbm6':'2:4',
-  'Dbadd9':'2:4',
-  'Dbmadd9':'2:4',
-  'Db9':'2:4',
-  'Dbm9':'2:4',
-  'DbM9':'2:4',
-  'Db11':'2:4',
-  'Db13':'2:4',
-  'Dbm7b5':'2:4',
-  'Db7b9':'2:4',
-  'Dbaug7':'2:4',
-  'DmM7':'2:5',
-  'Dsus2':'2:5',
-  'Dsus4':'2:5',
-  'D7sus4':'2:5',
-  'Ddim':'2:5',
-  'Ddim7':'2:5',
-  'Daug':'2:5',
-  'D6':'2:5',
-  'Dm6':'2:5',
-  'Dadd9':'2:5',
-  'Dmadd9':'2:5',
-  'D9':'2:5',
-  'Dm9':'2:5',
-  'DM9':'2:5',
-  'D11':'2:5',
-  'D13':'2:5',
-  'Dm7b5':'2:5',
-  'D7b9':'2:5',
-  'Daug7':'2:5',
-  'D#M7':'3:1',
-  'D#mM7':'3:1',
-  'D#sus2':'3:1',
-  'D#sus4':'3:1',
-  'D#7sus4':'3:1',
-  'D#dim':'3:1',
-  'D#dim7':'3:1',
-  'D#aug':'3:1',
-  'D#6':'3:1',
-  'D#m6':'3:1',
-  'D#add9':'3:1',
-  'D#madd9':'3:1',
-  'D#9':'3:1',
-  'D#m9':'3:1',
-  'D#M9':'3:1',
-  'D#11':'3:1',
-  'D#13':'3:1',
-  'D#m7b5':'3:1',
-  'D#7b9':'3:1',
-  'D#aug7':'3:1',
-  'EbM7':'3:1',
-  'EbmM7':'3:1',
-  'Ebsus2':'3:1',
-  'Ebsus4':'3:1',
-  'Eb7sus4':'3:1',
-  'Ebdim':'3:1',
-  'Ebdim7':'3:1',
-  'Ebaug':'3:1',
-  'Eb6':'3:1',
-  'Ebm6':'3:1',
-  'Ebadd9':'3:1',
-  'Ebmadd9':'3:1',
-  'Eb9':'3:1',
-  'Ebm9':'3:1',
-  'EbM9':'3:1',
-  'Eb11':'3:1',
-  'Eb13':'3:1',
-  'Ebm7b5':'3:1',
-  'Eb7b9':'3:1',
-  'Ebaug7':'3:1',
-  'EmM7':'0:0',
-  'Esus2':'0:0',
-  'Esus4':'0:0',
-  'E7sus4':'0:0',
-  'Edim':'0:0',
-  'Edim7':'0:0',
-  'Eaug':'0:0',
-  'E6':'0:0',
-  'Em6':'0:0',
-  'Eadd9':'0:0',
-  'Emadd9':'0:0',
-  'E9':'0:0',
-  'Em9':'0:0',
-  'EM9':'0:0',
-  'E11':'0:0',
-  'E13':'0:0',
-  'Em7b5':'0:0',
-  'E7b9':'0:0',
-  'Eaug7':'0:0',
-  'FmM7':'0:1',
-  'Fsus2':'0:1',
-  'Fsus4':'0:1',
-  'F7sus4':'0:1',
-  'Fdim':'0:1',
-  'Fdim7':'0:1',
-  'Faug':'0:1',
-  'F6':'0:1',
-  'Fm6':'0:1',
-  'Fadd9':'0:1',
-  'Fmadd9':'0:1',
-  'F9':'0:1',
-  'Fm9':'0:1',
-  'FM9':'0:1',
-  'F11':'0:1',
-  'F13':'0:1',
-  'Fm7b5':'0:1',
-  'F7b9':'0:1',
-  'Faug7':'0:1',
-  'F#M7':'0:2',
-  'F#mM7':'0:2',
-  'F#sus2':'0:2',
-  'F#sus4':'0:2',
-  'F#7sus4':'0:2',
-  'F#dim':'0:2',
-  'F#dim7':'0:2',
-  'F#aug':'0:2',
-  'F#6':'0:2',
-  'F#m6':'0:2',
-  'F#add9':'0:2',
-  'F#madd9':'0:2',
-  'F#9':'0:2',
-  'F#m9':'0:2',
-  'F#M9':'0:2',
-  'F#11':'0:2',
-  'F#13':'0:2',
-  'F#m7b5':'0:2',
-  'F#7b9':'0:2',
-  'F#aug7':'0:2',
-  'GbM7':'0:2',
-  'GbmM7':'0:2',
-  'Gbsus2':'0:2',
-  'Gbsus4':'0:2',
-  'Gb7sus4':'0:2',
-  'Gbdim':'0:2',
-  'Gbdim7':'0:2',
-  'Gbaug':'0:2',
-  'Gb6':'0:2',
-  'Gbm6':'0:2',
-  'Gbadd9':'0:2',
-  'Gbmadd9':'0:2',
-  'Gb9':'0:2',
-  'Gbm9':'0:2',
-  'GbM9':'0:2',
-  'Gb11':'0:2',
-  'Gb13':'0:2',
-  'Gbm7b5':'0:2',
-  'Gb7b9':'0:2',
-  'Gbaug7':'0:2',
-  'GmM7':'0:3',
-  'Gsus2':'0:3',
-  'Gsus4':'0:3',
-  'G7sus4':'0:3',
-  'Gdim':'0:3',
-  'Gdim7':'0:3',
-  'Gaug':'0:3',
-  'G6':'0:3',
-  'Gm6':'0:3',
-  'Gadd9':'0:3',
-  'Gmadd9':'0:3',
-  'G9':'0:3',
-  'Gm9':'0:3',
-  'GM9':'0:3',
-  'G11':'0:3',
-  'G13':'0:3',
-  'Gm7b5':'0:3',
-  'G7b9':'0:3',
-  'Gaug7':'0:3',
-  'G#M7':'0:4',
-  'G#mM7':'0:4',
-  'G#sus2':'0:4',
-  'G#sus4':'0:4',
-  'G#7sus4':'0:4',
-  'G#dim':'0:4',
-  'G#dim7':'0:4',
-  'G#aug':'0:4',
-  'G#6':'0:4',
-  'G#m6':'0:4',
-  'G#add9':'0:4',
-  'G#madd9':'0:4',
-  'G#9':'0:4',
-  'G#m9':'0:4',
-  'G#M9':'0:4',
-  'G#11':'0:4',
-  'G#13':'0:4',
-  'G#m7b5':'0:4',
-  'G#7b9':'0:4',
-  'G#aug7':'0:4',
-  'AbM7':'0:4',
-  'AbmM7':'0:4',
-  'Absus2':'0:4',
-  'Absus4':'0:4',
-  'Ab7sus4':'0:4',
-  'Abdim':'0:4',
-  'Abdim7':'0:4',
-  'Abaug':'0:4',
-  'Ab6':'0:4',
-  'Abm6':'0:4',
-  'Abadd9':'0:4',
-  'Abmadd9':'0:4',
-  'Ab9':'0:4',
-  'Abm9':'0:4',
-  'AbM9':'0:4',
-  'Ab11':'0:4',
-  'Ab13':'0:4',
-  'Abm7b5':'0:4',
-  'Ab7b9':'0:4',
-  'Abaug7':'0:4',
-  'AmM7':'1:0',
-  'Asus2':'1:0',
-  'Asus4':'1:0',
-  'A7sus4':'1:0',
-  'Adim':'1:0',
-  'Adim7':'1:0',
-  'Aaug':'1:0',
-  'A6':'1:0',
-  'Am6':'1:0',
-  'Aadd9':'1:0',
-  'Amadd9':'1:0',
-  'A9':'1:0',
-  'Am9':'1:0',
-  'AM9':'1:0',
-  'A11':'1:0',
-  'A13':'1:0',
-  'Am7b5':'1:0',
-  'A7b9':'1:0',
-  'Aaug7':'1:0',
-  'A#M7':'1:1',
-  'A#mM7':'1:1',
-  'A#sus2':'1:1',
-  'A#sus4':'1:1',
-  'A#7sus4':'1:1',
-  'A#dim':'1:1',
-  'A#dim7':'1:1',
-  'A#aug':'1:1',
-  'A#6':'1:1',
-  'A#m6':'1:1',
-  'A#add9':'1:1',
-  'A#madd9':'1:1',
-  'A#9':'1:1',
-  'A#m9':'1:1',
-  'A#M9':'1:1',
-  'A#11':'1:1',
-  'A#13':'1:1',
-  'A#m7b5':'1:1',
-  'A#7b9':'1:1',
-  'A#aug7':'1:1',
-  'BbM7':'1:1',
-  'BbmM7':'1:1',
-  'Bbsus2':'1:1',
-  'Bbsus4':'1:1',
-  'Bb7sus4':'1:1',
-  'Bbdim':'1:1',
-  'Bbdim7':'1:1',
-  'Bbaug':'1:1',
-  'Bb6':'1:1',
-  'Bbm6':'1:1',
-  'Bbadd9':'1:1',
-  'Bbmadd9':'1:1',
-  'Bb9':'1:1',
-  'Bbm9':'1:1',
-  'BbM9':'1:1',
-  'Bb11':'1:1',
-  'Bb13':'1:1',
-  'Bbm7b5':'1:1',
-  'Bb7b9':'1:1',
-  'Bbaug7':'1:1',
-  'BmM7':'1:2',
-  'Bsus2':'1:2',
-  'Bsus4':'1:2',
-  'B7sus4':'1:2',
-  'Bdim':'1:2',
-  'Bdim7':'1:2',
-  'Baug':'1:2',
-  'B6':'1:2',
-  'Bm6':'1:2',
-  'Badd9':'1:2',
-  'Bmadd9':'1:2',
-  'B9':'1:2',
-  'Bm9':'1:2',
-  'BM9':'1:2',
-  'B11':'1:2',
-  'B13':'1:2',
-  'Bm7b5':'1:2',
-  'B7b9':'1:2',
-  'Baug7':'1:2'
+  'A#m7':'1:1','Bbm7':'1:1',
 };
 
 // Keyboard — chord tones as semitone sets relative to root (0=root)
@@ -1362,27 +883,12 @@ function getKeyboardTones(chordName) {
 // =====================================================================
 const INSTRUMENT_DB = { ukulele: DB_UKULELE, guitar: DB_GUITAR, bass: DB_BASS };
 
-// 異名同音変換マップ
-const ENHARMONIC = {
-  'C#':'Db','Db':'C#','D#':'Eb','Eb':'D#','F#':'Gb','Gb':'F#',
-  'G#':'Ab','Ab':'G#','A#':'Bb','Bb':'A#',
-};
 function lookup(chordName, inst) {
   let s = chordName.replace(/♭/g,'b').replace(/♯/g,'#')
                    .replace(/[Mm]aj7/,'M7').replace(/[Mm]aj9/,'M9');
   if (inst === 'keyboard') return getKeyboardTones(s) ? chordName : null;
   const db = INSTRUMENT_DB[inst] || DB_UKULELE;
-  if (db[s]) return db[s];
-  // 異名同音で再試行
-  const rootMatch = s.match(/^([A-G][#b]?)(.*)/);
-  if (rootMatch) {
-    const altRoot = ENHARMONIC[rootMatch[1]];
-    if (altRoot) {
-      const altKey = altRoot + rootMatch[2];
-      if (db[altKey]) return db[altKey];
-    }
-  }
-  return null;
+  return db[s] || null;
 }
 
 // =====================================================================
@@ -1686,7 +1192,6 @@ const INST_LABEL = { ukulele:'ウクレレ', guitar:'ギター', bass:'ベース
 function render() {
   const raw = textarea.value;
   document.getElementById('charCount').textContent = raw.length + ' 文字';
-  const ccm = document.getElementById('charCountMob'); if(ccm) ccm.textContent = raw.length + ' 文字';
   printTitle.textContent = titleInput.value.trim();
   const metaParts = [];
   const lyricist = (document.getElementById('lyricistInput')||{value:''}).value.trim();
@@ -1995,44 +1500,6 @@ if (mdb) mdb.addEventListener('click', () => {
   }
 });
 
-// ── インライン挿入ボタン ──
-(function() {
-  // 最後にコードピッカーで選ばれたコードを記憶
-  let lastChord = '';
-  // chordPickerがselRootとselSuffixを更新したら呼ばれるように
-  window._cpUpdateHook = function(root, suffix) {
-    lastChord = '[' + root + suffix + ']';
-  };
-
-  function insertToTextarea(text) {
-    const ta = document.getElementById('lyricsInput');
-    if (!text) return;
-    const start = ta.selectionStart ?? ta.value.length;
-    const end   = ta.selectionEnd   ?? ta.value.length;
-    ta.value = ta.value.substring(0, start) + text + ta.value.substring(end);
-    const pos = start + text.length;
-    ta.selectionStart = ta.selectionEnd = pos;
-    ta.focus();
-    if (typeof render === 'function') render();
-    const sb = document.getElementById('libSaveBtn');
-    if (sb) { sb.textContent = '💾 保存*'; sb.classList.remove('saved'); }
-  }
-
-  document.getElementById('chordInsertInlineBtn').addEventListener('click', () => {
-    const btn = document.getElementById('chordInsertInlineBtn');
-    if (!lastChord) {
-      btn.textContent = '← まず選択';
-      btn.classList.add('done');
-      setTimeout(() => { btn.textContent = '挿入'; btn.classList.remove('done'); }, 1500);
-      return;
-    }
-    insertToTextarea(lastChord);
-    btn.textContent = '✓ ' + lastChord;
-    btn.classList.add('done');
-    setTimeout(() => { btn.textContent = '挿入'; btn.classList.remove('done'); }, 1500);
-  });
-})();
-
 // ── Mobile tab switching ──
 function switchMobTab(tab) {
   if (window.innerWidth > 700) return;
@@ -2261,34 +1728,23 @@ document.getElementById('pdfBtn').addEventListener('click', async () => {
     </div>
 
     <div class="help-section">
-      <h3>🎹 コードの入力補助</h3>
-      <p>編集画面の <code>コード</code> ボタンを押すとコード選択ポップアップが開きます。ルート音とコード種類を選んで <code>📋 コピー</code> を押すとクリップボードにコピーされます。</p>
-      <p style="margin-top:6px;">また、コードを選んだあと <code>挿入</code> ボタンを押すと、テキストエリアのカーソル位置に直接 <code>[Cm]</code> のような形で挿入できます。</p>
-    </div>
-
-    <div class="help-section">
       <h3>📚 曲の保存・管理</h3>
-      <p>タイトル・作詞者・作曲者を入力して <code>💾 保存</code> ボタンで保存します。スマホでは編集画面上部のプルダウンから曲を選択・読み込みできます。<code>🗑</code> ボタンで削除も可能です。保存した曲はブラウザに記録されます。</p>
+      <p>タイトルを入力して <code>💾 保存</code> ボタンで保存します。左の曲リストから選択して読み込めます。保存した曲はブラウザに記録されます。</p>
     </div>
 
     <div class="help-section">
       <h3>🎸 楽器の切り替え</h3>
-      <p>上部の楽器ボタンで <strong>ウクレレ・ギター・ベース・キーボード</strong> を切り替えると、コード図が変わります。ウクレレ・ギター・ベースはフレット図、キーボードは鍵盤図が表示されます。</p>
+      <p>上部の楽器ボタンで <strong>ウクレレ・ギター・ベース・キーボード</strong> を切り替えると、コード図が変わります。</p>
     </div>
 
     <div class="help-section">
       <h3>🔀 移調</h3>
-      <p>プレビュー上部の <code>−</code> <code>＋</code> ボタンで半音単位で移調できます。<code>↺</code> でリセット。移調した状態で保存することもできます。</p>
+      <p>プレビュー上部の <code>−</code> <code>＋</code> ボタンで半音単位で移調できます。↺ でリセット。</p>
     </div>
 
     <div class="help-section">
       <h3>🖨 印刷・PDF保存</h3>
-      <p>プレビュー上部の <code>🖨 印刷</code> または <code>📄 PDF保存</code> ボタンでA4サイズに出力できます。コード図も含めて印刷されます。</p>
-    </div>
-
-    <div class="help-section">
-      <h3>🌙 テーマ切り替え</h3>
-      <p>画面右上の <code>🌙 ダーク</code> / <code>☀️ ライト</code> ボタンで背景の明暗を切り替えられます。</p>
+      <p>プレビュー上部の <code>🖨 印刷</code> または <code>📄 PDF保存</code> ボタンでA4サイズに出力できます。</p>
     </div>
   </div>
 </div>
@@ -2303,136 +1759,6 @@ document.getElementById('helpClose').addEventListener('click', () => {
 document.getElementById('helpOverlay').addEventListener('click', (e) => {
   if (e.target === e.currentTarget) e.currentTarget.classList.remove('open');
 });
-</script>
-
-<!-- Chord Picker Modal -->
-<div class="chord-picker-overlay" id="chordPickerOverlay">
-  <div class="chord-picker-modal">
-    <button class="cp-close" id="cpClose">✕</button>
-    <h2>コード選択</h2>
-    <div class="cp-section-label">ルート音</div>
-    <div class="cp-root-grid" id="cpRootGrid"></div>
-    <div class="cp-section-label">コード種類</div>
-    <div class="cp-suffix-grid" id="cpSuffixGrid"></div>
-    <div class="cp-preview">
-      <span class="cp-preview-text" id="cpPreview">[C]</span>
-      <button class="cp-copy-btn" id="cpCopyBtn">📋 コピー</button>
-    </div>
-  </div>
-</div>
-
-<script>
-(function() {
-  const ROOTS = ['C','C#','D','Eb','E','F','F#','G','Ab','A','Bb','B'];
-  const SUFFIXES = [
-    { label: 'メジャー', val: '' },
-    { label: 'マイナー', val: 'm' },
-    { label: '7',        val: '7' },
-    { label: 'm7',       val: 'm7' },
-    { label: 'M7',       val: 'M7' },
-    { label: 'mM7',      val: 'mM7' },
-    { label: 'sus2',     val: 'sus2' },
-    { label: 'sus4',     val: 'sus4' },
-    { label: '7sus4',    val: '7sus4' },
-    { label: 'dim',      val: 'dim' },
-    { label: 'dim7',     val: 'dim7' },
-    { label: 'aug',      val: 'aug' },
-    { label: '6',        val: '6' },
-    { label: 'm6',       val: 'm6' },
-    { label: 'add9',     val: 'add9' },
-    { label: 'madd9',    val: 'madd9' },
-    { label: '9',        val: '9' },
-    { label: 'm9',       val: 'm9' },
-    { label: 'M9',       val: 'M9' },
-    { label: '11',       val: '11' },
-    { label: '13',       val: '13' },
-    { label: 'm7b5',     val: 'm7b5' },
-    { label: '7b9',      val: '7b9' },
-    { label: 'aug7',     val: 'aug7' },
-  ];
-
-  let selRoot = 'C', selSuffix = '';
-
-  function buildGrid() {
-    const rg = document.getElementById('cpRootGrid');
-    const sg = document.getElementById('cpSuffixGrid');
-    rg.innerHTML = '';
-    sg.innerHTML = '';
-
-    ROOTS.forEach(r => {
-      const b = document.createElement('button');
-      b.className = 'cp-btn' + (r === selRoot ? ' selected' : '');
-      b.textContent = r;
-      b.addEventListener('click', () => { selRoot = r; updateAll(); });
-      rg.appendChild(b);
-    });
-
-    SUFFIXES.forEach(s => {
-      const b = document.createElement('button');
-      b.className = 'cp-btn' + (s.val === selSuffix ? ' selected' : '');
-      b.textContent = s.label;
-      b.addEventListener('click', () => { selSuffix = s.val; updateAll(); });
-      sg.appendChild(b);
-    });
-  }
-
-  function updateAll() {
-    // ボタンのselectedを更新
-    document.querySelectorAll('#cpRootGrid .cp-btn').forEach((b, i) => {
-      b.classList.toggle('selected', ROOTS[i] === selRoot);
-    });
-    document.querySelectorAll('#cpSuffixGrid .cp-btn').forEach((b, i) => {
-      b.classList.toggle('selected', SUFFIXES[i].val === selSuffix);
-    });
-    document.getElementById('cpPreview').textContent = '[' + selRoot + selSuffix + ']';
-    // コピーボタンをリセット
-    const cb = document.getElementById('cpCopyBtn');
-    cb.textContent = '📋 コピー';
-    cb.classList.remove('copied');
-    // インライン挿入ボタンに選択中コードを伝える
-    if (typeof window._cpUpdateHook === 'function') window._cpUpdateHook(selRoot, selSuffix);
-  }
-
-  // コピーボタン
-  document.getElementById('cpCopyBtn').addEventListener('click', () => {
-    const text = '[' + selRoot + selSuffix + ']';
-    navigator.clipboard.writeText(text).then(() => {
-      const cb = document.getElementById('cpCopyBtn');
-      cb.textContent = '✓ コピーしました！';
-      cb.classList.add('copied');
-        setTimeout(() => {
-        document.getElementById('chordPickerOverlay').classList.remove('open');
-      }, 800);
-    }).catch(() => {
-      // fallback
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed'; ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select(); document.execCommand('copy');
-      document.body.removeChild(ta);
-      const cb = document.getElementById('cpCopyBtn');
-      cb.textContent = '✓ コピーしました！';
-      cb.classList.add('copied');
-      setTimeout(() => {
-        document.getElementById('chordPickerOverlay').classList.remove('open');
-      }, 800);
-    });
-  });
-
-  // 開閉
-  document.getElementById('chordPickBtn').addEventListener('click', () => {
-    buildGrid();
-    updateAll();
-    document.getElementById('chordPickerOverlay').classList.add('open');
-  });
-  document.getElementById('cpClose').addEventListener('click', () => {
-    document.getElementById('chordPickerOverlay').classList.remove('open');
-  });
-  document.getElementById('chordPickerOverlay').addEventListener('click', (e) => {
-    if (e.target === e.currentTarget) e.currentTarget.classList.remove('open');
-  });
-})();
 </script>
 
 <script>
